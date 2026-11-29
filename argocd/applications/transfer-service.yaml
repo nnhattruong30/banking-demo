@@ -14,7 +14,7 @@ spec:
   project: default
   source:
     repoURL: https://github.com/nnhattruong30/banking-demo.git
-    targetRevision: feat/my-custom
+    targetRevision: develop
     path: helm
     helm:
       releaseName: banking-demo-transfer-service
